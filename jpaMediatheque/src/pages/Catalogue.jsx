@@ -78,7 +78,10 @@ export default function Catalogue() {
     return (
         <section>
             <Navbar />
-            <Filarial titrePage="Catalogue" />
+            <Filarial
+                titrePage="Catalogue"
+                titresuite={mediathequeChoisie ? `Catalogue de ${mediathequeChoisie.nom}` : undefined}
+            />
             <main className="min-h-screen bg-linear-to-r from-slate-900  to-slate-700">
                 <div className="mx-auto w-full max-w-7xl px-6 py-10 md:py-14">
 
