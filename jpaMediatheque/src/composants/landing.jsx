@@ -56,7 +56,7 @@ export default function Landing() {
                         {titre}
                     </h1>
                     <p className="mb-8 text-lg text-white md:text-xl">
-                        Explorez notre médiathèque gratuitement <br></br>et accédez à tout notre catalogue.
+                        Explorez nos médiathèques gratuitement <br></br>et accédez à tout notre catalogue.
                     </p>
                     <Link
                         to="/mediatheques"
